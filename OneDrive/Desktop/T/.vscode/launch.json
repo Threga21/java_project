@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ThregaApplication<threga>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.threga.threga.ThregaApplication",
+            "projectName": "threga",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
